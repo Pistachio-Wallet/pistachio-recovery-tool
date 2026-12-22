@@ -13,7 +13,7 @@
     "@zerodev/ecdsa-validator": "5.4.9",
     "@zerodev/sdk": "5.5.10",
     "tslib": "2.8.1",
-    "viem": "2.55.10"
+    "viem": "2.58.15"
   },
   "devDependencies": {
     "buffer": "6.0.3",
